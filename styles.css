@@ -1,0 +1,35 @@
+body{
+    background-color: white;
+}
+
+.Heading{
+    text-align: center;
+}
+
+.Three{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.Card{
+    width: 250px;
+    height: 350px;
+    border: 0.5px solid rgb(99, 97, 97);
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+.Box{
+    width: 250px;
+    height: 200px;
+    border: 0.5px solid rgb(99, 97, 97);
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.Colour{
+    width: 180px;
+    border: 3px solid brown;
+}
